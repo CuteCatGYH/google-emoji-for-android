@@ -1,0 +1,17 @@
+Third-Party Notice
+
+This module bundles the following third-party font software:
+
+- File: system/fonts/NotoColorEmoji.ttf
+- Font Name: Noto Color Emoji
+- Version: Version 2.055;GOOG;noto-emoji:20260909:d95d1b76f2c62771c34acbbcd7269145e8398e10
+- Copyright: Copyright 2022 Google Inc.
+- License: SIL Open Font License, Version 1.1 (OFL-1.1)
+- License URL: http://scripts.sil.org/OFL
+- Upstream Repository: https://github.com/googlefonts/noto-emoji
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font
+License for the specific language, permissions and limitations governing your
+use of this Font Software.
