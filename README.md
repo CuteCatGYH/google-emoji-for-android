@@ -33,6 +33,31 @@ Systemlessly replaces Samsung One UI 5+ (and Android 13+/OEM) Emoji with Google 
 - **版本**：`Version 2.055;GOOG;noto-emoji:20260909:d95d1b76f2c62771c34acbbcd7269145e8398e10`
 - **上游项目**：[googlefonts/noto-emoji](https://github.com/googlefonts/noto-emoji)
 
+## 目录结构
+
+```text
+.
+├── META-INF/
+│   └── com/
+│       └── google/
+│           └── android/
+│               ├── update-binary    # 模块安装引导脚本
+│               └── updater-script   # 刷机包占位脚本
+├── assets/
+│   └── pig-descends.jpg             # README 配图
+├── system/
+│   └── fonts/
+│       └── NotoColorEmoji.ttf       # 内置 Google Noto Color Emoji（COLRv1）
+├── customize.sh                     # 安装逻辑：系统版本校验、字体扫描替换、指纹记录与状态初始化
+├── module.prop                      # 模块元数据（名称、版本、静态简介等）
+├── restore-desc.sh                  # 模块停用后于 service.d 执行的简介恢复脚本
+├── service.sh                       # 开机校验字体指纹并更新模块动态简介
+├── uninstall.sh                     # 卸载清理脚本（字体副本、残留目录与 service.d 脚本）
+├── LICENSE                          # 模块脚本开源许可（MIT）
+├── NOTICE                           # 内置字体版权与 SIL OFL-1.1 声明
+└── README.md
+```
+
 ## 打包与安装
 
 1. 从 [Releases](../../releases) 下载模块压缩包（或在仓库根目录排除 `.git`、`assets/`、文档与许可文件后打包为 `.zip`）。
